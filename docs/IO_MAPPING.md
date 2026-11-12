@@ -46,3 +46,7 @@ Source: Project_01_Start_Stop.pdf, page 4. These are the original report tags, n
 Auxiliary relays `M1`–`M9` and `MA`–`ME` hold fault, permission, operating mode, start, and acknowledgement state.
 
 **Note:** Input contact polarity and the actual electrical wiring must be validated independently. `ESTOP_OK` is a status signal, not proof of a safety-rated E-stop circuit.
+
+## Report reference
+
+See [the original PDF (page 4)](Project_01_Start_Stop.pdf) for the physical input/output tables and PLC function settings.

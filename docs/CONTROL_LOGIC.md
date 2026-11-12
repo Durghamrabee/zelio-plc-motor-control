@@ -45,3 +45,11 @@ flowchart TD
 ```
 
 This flow is explanatory only. The `.zm2` project needs to be opened in a compatible Zelio Soft release, simulated, and verified for transition edge cases and correct fault/reset behavior.
+
+## Reference diagrams
+
+- [Original six-page PDF report](Project_01_Start_Stop.pdf)
+- [Ladder diagram, page 2](images/ladder-page-2.png)
+- [Ladder diagram, page 3](images/ladder-page-3.png)
+
+These images are taken from the author's PDF export; examine the native `.zm2` project in Zelio Soft 2 for editing and simulation.

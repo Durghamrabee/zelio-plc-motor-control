@@ -7,7 +7,7 @@
 
 An educational motor-control PLC project with **manual/automatic operation**, timed startup, warning indication, overload and contactor-feedback fault monitoring, alarm acknowledgement, and maintenance reminders.
 
-> **Upload status:** Documentation is available in this repository. The author's original `Project_01_Start_Stop.zm2` and six-page `Project_01_Start_Stop.pdf`, along with ladder preview images, are part of the prepared release package but are **not yet committed to GitHub**. The complete package is available in the original ChatGPT conversation. Simulation success is stated in the PDF; it was not independently verified for this GitHub release.
+> **Repository status:** The original Zelio `.zm2` program, six-page PDF report, and two ladder preview images are now committed. Their Git blob hashes were checked against the author's uploaded files. The report states the simulation was successful; no independent simulation or physical commissioning has been performed for this publication.
 
 ## Engineering summary
 
@@ -22,6 +22,19 @@ An educational motor-control PLC project with **manual/automatic operation**, ti
 | `T4` contactor feedback delay | 2 seconds |
 | `C1` maintenance counter | 10 motor starts |
 | Ladder networks | 001–039 in the PDF export; network 011 is blank |
+
+## Program and report
+
+- **[Download original Zelio project (.zm2)](source/Project_01_Start_Stop.zm2)** — open with a compatible version of Zelio Soft 2.
+- **[Read the full 6-page PDF report](docs/Project_01_Start_Stop.pdf)** — exported ladder diagrams, I/O lists, timers and counter settings.
+- **[Ladder diagram, page 2](docs/images/ladder-page-2.png)** · **[Ladder diagram, page 3](docs/images/ladder-page-3.png)**
+- [File integrity checksums](SHA256SUMS.txt)
+
+### Ladder logic preview
+
+![Zelio ladder diagram — report page 2](docs/images/ladder-page-2.png)
+
+![Zelio ladder diagram — report page 3](docs/images/ladder-page-3.png)
 
 ## Functions
 
@@ -44,7 +57,7 @@ An educational motor-control PLC project with **manual/automatic operation**, ti
 
 ## Opening the native project
 
-Once `source/Project_01_Start_Stop.zm2` is uploaded, open it in a compatible Schneider Electric Zelio Soft 2 installation and verify the selected `SR3B261BD` module, I/O configuration, timers, and safety logic. Do not infer native project compatibility from the PDF alone.
+Download the [native `.zm2` file](source/Project_01_Start_Stop.zm2) and open it in a compatible Schneider Electric Zelio Soft 2 installation. Verify the `SR3B261BD` module configuration, ladder operations, timing and I/O assignments before making hardware connections. The file has been published intact, but it was not independently run in Zelio Soft during this repository update.
 
 ## Safety disclaimer
 

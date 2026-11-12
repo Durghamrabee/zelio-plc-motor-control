@@ -9,4 +9,6 @@
 ## GitHub documentation — 2026-11-12
 
 - Added README, Arabic overview, I/O map, logic walkthrough, test plan and release notes.
-- Original binary files and ladder images remain to be added to this repository.
+- Added the original native `.zm2` file, PDF report and ladder-diagram preview images.
+- Organized source and documentation directories and updated file links.
+- Checked original asset integrity by SHA-256 and Git blob SHA-1.

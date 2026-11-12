@@ -12,7 +12,14 @@ The author provided:
 - `Project_01_Start_Stop.zm2` (native proprietary Zelio project file)
 - `Project_01_Start_Stop.pdf` (six-page exported engineering report)
 
-Both assets are preserved in the downloadable GitHub-ready ZIP prepared outside this repository. **This GitHub repository currently contains the text documentation only; binary source, PDF and preview images still require uploading.**
+Both original assets are now present in the repository and their Git blob hashes match the user's submitted files. The SHA-256 checksums recorded in [SHA256SUMS.txt](../SHA256SUMS.txt) have been verified against the originals.
+
+| Asset | Repository location |
+| --- | --- |
+| Native Zelio program | [source/Project_01_Start_Stop.zm2](../source/Project_01_Start_Stop.zm2) |
+| PDF report | [docs/Project_01_Start_Stop.pdf](Project_01_Start_Stop.pdf) |
+| Ladder preview page 2 | [docs/images/ladder-page-2.png](images/ladder-page-2.png) |
+| Ladder preview page 3 | [docs/images/ladder-page-3.png](images/ladder-page-3.png) |
 
 ## Report structure
 
