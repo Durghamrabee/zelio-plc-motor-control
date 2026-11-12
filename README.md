@@ -7,8 +7,6 @@
 
 An educational motor-control PLC project with **manual/automatic operation**, timed startup, warning indication, overload and contactor-feedback fault monitoring, alarm acknowledgement, and maintenance reminders.
 
-> **Repository status:** The original Zelio `.zm2` program, six-page PDF report, and two ladder preview images are now committed. Their Git blob hashes were checked against the author's uploaded files. The report states the simulation was successful; no independent simulation or physical commissioning has been performed for this publication.
-
 ## Engineering summary
 
 | Parameter | Value |
