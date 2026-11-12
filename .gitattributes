@@ -1,0 +1,5 @@
+*.zm2 binary
+*.pdf binary
+*.png binary
+*.md text eol=lf
+*.txt text eol=lf
